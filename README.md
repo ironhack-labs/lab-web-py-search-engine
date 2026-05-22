@@ -57,6 +57,7 @@ Crea `buscar.py` con una función `buscar(query, n_resultados=3)` que:
 3. Devuelva los resultados con el score de similitud
 
 Prueba con estas queries:
+
 - "¿cómo hacer una API en Python?"
 - "diferencias entre frameworks de frontend"
 - "cómo funciona la autenticación en aplicaciones web"
