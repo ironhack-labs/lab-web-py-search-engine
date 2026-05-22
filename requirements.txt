@@ -1,0 +1,10 @@
+openai
+chromadb
+python-dotenv
+tiktoken
+jupyter
+pandas
+matplotlib
+seaborn
+fastapi
+uvicorn
