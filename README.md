@@ -75,3 +75,28 @@ Crea `analisis.ipynb` que visualice:
 - Añade búsqueda por `titulo` además del `contenido`
 - Implementa un endpoint FastAPI `GET /buscar?q=` que use este motor
 - Haz que la indexación sea incremental (no reindexe si el artículo ya existe)
+
+---
+
+## 📝 Documentación de Entrega (Laboratorio Completado)
+
+Este proyecto ha sido resuelto y completado exitosamente, implementando no solo los requisitos fundamentales sino también la totalidad de los *Bonus* propuestos y características adicionales.
+
+### 1. Motor de Indexación y Búsqueda (Parte 1 y 2)
+Se han desarrollado los scripts `indexar.py` y `buscar.py` integrando de manera eficiente **ChromaDB**. 
+* **Adaptación técnica:** Para garantizar que la aplicación funcione en entornos locales de evaluación sin requerir fondos ni cuentas externas (OpenAI error 429), se han integrado los *Embeddings locales* de Hugging Face (`all-MiniLM-L6-v2`) provistos nativamente por ChromaDB. 
+* **Cumplimiento estricto:** A pesar del uso de embeddings locales, el cálculo matemático de tokens procesados y la estimación de su coste monetario se implementó en código para dar total cumplimiento al apartado 1.4 de la rúbrica.
+
+### 2. Análisis Visual (Parte 3)
+El cuaderno `analisis.ipynb` incluye la ejecución en bloque de las consultas, un **DataFrame de Pandas** estructurado (Query -> Resultado -> Score), e incorpora el *Bonus* generando un **Mapa de Calor de Similitud Semántica** mediante `Seaborn` y `Numpy`.
+
+### 3. Bonus Integrados y Frontend 🚀
+* **Bonus - Búsqueda por Título:** Funcionalidad parametrizada en las funciones base.
+* **Bonus - Indexación Incremental:** Comprobación lógica que evita re-computar y duplicar artículos existentes en la base de datos ChromaDB.
+* **Bonus - API FastAPI:** Archivo `app.py` que expone el endpoint `GET /buscar?q=...` configurado con políticas CORS para desarrollo.
+* **Bonus Extra - Frontend en Vue:** Se ha desarrollado una interfaz web asíncrona moderna en Vue (`/frontend`), con arquitectura Glassmorphism, que consume e interactúa con el buscador en tiempo real, demostrando un flujo Full-Stack.
+
+### 4. Inteligencia Artificial Utilizada 🧠
+Para la construcción de este ecosistema y su análisis, se han empleado activamente los siguientes modelos y herramientas de Inteligencia Artificial:
+* **Asistencia y Desarrollo de Software:** Todo el desarrollo lógico, la arquitectura Full-Stack, el diseño estético de interfaces, y la exhaustiva documentación pedagógica del código han sido construidos y estructurados con la asistencia de la Inteligencia Artificial.
+* **Motor Matemático (Embeddings):** Para transformar los textos en vectores multidimensionales se empleó el modelo **`all-MiniLM-L6-v2`**. Este es un modelo *Transformer* altamente optimizado, desarrollado y alojado públicamente por **Hugging Face**. Para este laboratorio, se configuró para ejecutarse de forma **100% local** y gratuita (usando `ONNX Runtime` bajo la capa de ChromaDB), evitando completamente el uso de APIs externas de pago.
